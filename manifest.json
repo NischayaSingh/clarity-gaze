@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ClarityGaze",
+  "version": "1.2.0",
+  "description": "Notices when you reread a paragraph and offers it in plain words. Everything runs on your device.",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "ClarityGaze", "default_icon": { "32": "icons/icon32.png" } },
+  "icons": { "32": "icons/icon32.png", "128": "icons/icon128.png" },
+  "content_scripts": [{ "matches": ["http://*/*", "https://*/*", "file:///*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self' data: blob:; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'self'"
+  }
+}

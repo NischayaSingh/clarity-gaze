@@ -1,0 +1,29 @@
+{
+  "name": "clarity-gaze",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Privacy-first, gaze-triggered paragraph simplification for neurodivergent readers",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "fetch-model": "node scripts/fetch-model.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/",
+    "demo": "node scripts/serve-demo.mjs",
+    "e2e": "node --experimental-websocket scripts/e2e.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "benchmark:ai": "node --experimental-websocket scripts/benchmark-ai.mjs",
+    "demo:live": "node --experimental-websocket scripts/demo-live.mjs",
+    "train:setup": "uv venv training/.venv && uv pip install --python training/.venv/bin/python -r training/requirements.txt && training/.venv/bin/python training/fetch_base.py",
+    "train": "cd training && .venv/bin/python make_data.py && .venv/bin/python train.py --epochs 0.6 --lr 3e-4 && .venv/bin/python export.py",
+    "camera": "node --experimental-websocket scripts/camera-live.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "pdfjs-dist": "^5.6.205",
+    "webgazer": "^3.5.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

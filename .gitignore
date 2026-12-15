@@ -1,0 +1,8 @@
+node_modules/
+dist/
+models/
+training/.venv/
+training/base/
+training/out/
+__pycache__/
+*.zip

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="popup">
+  <head>
+    <meta charset="utf-8" />
+    <title>ClarityGaze</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="popup">
+    <main>
+      <h1>ClarityGaze</h1>
+      <label class="row switch"><input type="checkbox" id="enabled" /> Reading help is on</label>
+      <p class="muted" id="status" role="status"></p>
+
+      <label>Where you are looking
+        <select id="source">
+          <option value="webcam">Webcam eye tracking</option>
+          <option value="mouse">Mouse pointer (demo, no camera)</option>
+        </select>
+      </label>
+      <label>How to rewrite
+        <select id="engine">
+          <option value="learn">Learn what suits my eyes (recommended)</option>
+          <option value="rules">Always simple rules</option>
+          <option value="ai">Always the trained AI (experimental)</option>
+        </select>
+      </label>
+      <label class="row"><input type="checkbox" id="learnWithAi" /> Let learning try the AI wording too</label>
+      <p class="muted">AI wording can get the meaning wrong. Check the original.</p>
+      <label>Sensitivity
+        <select id="sensitivity">
+          <option value="low">Low: after 4 rereads</option>
+          <option value="medium">Medium: after 3 rereads</option>
+          <option value="high">High: after 2 rereads</option>
+        </select>
+      </label>
+      <label class="row"><input type="checkbox" id="showGazeDot" /> Show where the tracker thinks you look</label>
+
+      <label class="row"><input type="checkbox" id="keepExamples" /> Keep rewrites I read, to train the model later (this computer only)</label>
+      <p class="muted" id="learned"></p>
+
+      <div class="actions">
+        <a class="button" href="onboarding.html" target="_blank">Set up camera</a>
+        <a class="button" href="viewer.html" target="_blank">Open a PDF</a>
+        <button type="button" id="export">Export training examples</button>
+        <button type="button" id="forget">Forget what it learned</button>
+      </div>
+      <p class="muted">Tip: point at a paragraph and press Alt+Shift+S to simplify it right away.</p>
+      <p class="muted">Nothing leaves this computer. No telemetry.</p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

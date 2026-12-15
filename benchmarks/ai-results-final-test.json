@@ -1,0 +1,143 @@
+[
+  {
+    "index": 0,
+    "engine": "ai",
+    "seconds": 1.44,
+    "gradeBefore": 11.849565217391305,
+    "gradeAfter": 9.209473684210526,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "If a shareholder does not claim a dividend for 7 years, the money is transferred to the government fund."
+    ]
+  },
+  {
+    "index": 1,
+    "engine": "rules",
+    "seconds": 0.387,
+    "gradeBefore": 13.556842105263158,
+    "gradeAfter": 13.556842105263158,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Subject to the availability of seats, a candidate securing 60 percent marks or above is entitled to direct admission."
+    ],
+    "discarded": "- Candidates who get at least 60 percent marks are eligible for direct admission.\n- This applies even if seats are not available."
+  },
+  {
+    "index": 2,
+    "engine": "rules",
+    "seconds": 0.316,
+    "gradeBefore": 10.823478260869567,
+    "gradeAfter": 10.823478260869567,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Any amount drawn in excess of the approved limit of Rs. 40,000 attracts interest at 18 percent per annum on the excess portion."
+    ],
+    "discarded": "- Amounts drawn more than the approved limit of Rs. 40,000 are usually paid at 18 percent each year."
+  },
+  {
+    "index": 3,
+    "engine": "ai",
+    "seconds": 0.328,
+    "gradeBefore": 15.400000000000002,
+    "gradeAfter": 8.009090909090911,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "The earnest money of the unsuccessful tenderers is not charged at all.",
+      "The money is then forfeited if the successful tenderer withdraws."
+    ]
+  },
+  {
+    "index": 4,
+    "engine": "rules",
+    "seconds": 0.349,
+    "gradeBefore": 7.346315789473689,
+    "gradeAfter": 6.310588235294119,
+    "note": "AI rewrite discarded (a number was dropped).",
+    "bullets": [
+      "From 1 April, the monthly maintenance charge stands revised from Rs. 1,200 to Rs. 1,450 per flat."
+    ],
+    "discarded": "- The monthly maintenance charge is now revised to Rs. 1,450 for a flat.\n- This change comes into effect from 1 April."
+  },
+  {
+    "index": 5,
+    "engine": "ai",
+    "seconds": 0.228,
+    "gradeBefore": 15.220000000000002,
+    "gradeAfter": 13.063333333333333,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "A government servant cannot get reimbursement without the original bills being attached and signed by the treating physician."
+    ]
+  },
+  {
+    "index": 6,
+    "engine": "rules",
+    "seconds": 0.317,
+    "gradeBefore": 10.888461538461542,
+    "gradeAfter": 10.486666666666668,
+    "note": "AI rewrite discarded (\"only\" was not in the original).",
+    "bullets": [
+      "Save as otherwise provided, every notice under this scheme will be treated as served if sent by registered post to the last known address."
+    ],
+    "discarded": "- Notice under this scheme is valid only if sent by registered post to the last known address.\n- This applies even if the notice says otherwise."
+  },
+  {
+    "index": 7,
+    "engine": "rules",
+    "seconds": 0.206,
+    "gradeBefore": 9.830526315789477,
+    "gradeAfter": 9.830526315789477,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Owing to renovation work, the reading room will remain closed to all members from 5 May until further notice."
+    ],
+    "discarded": "- The reading room cannot be used from 5 May until another notice is told."
+  },
+  {
+    "index": 8,
+    "engine": "ai",
+    "seconds": 0.269,
+    "gradeBefore": 11.090000000000003,
+    "gradeAfter": 6.746578947368423,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "The discretion to waive the processing charge is with the branch manager.",
+      "Its decision is always final and binding."
+    ]
+  },
+  {
+    "index": 9,
+    "engine": "rules",
+    "seconds": 0.22,
+    "gradeBefore": 13.5125,
+    "gradeAfter": 13.5125,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Claimants who have already availed compensation from any other source are thereby disqualified from applying again."
+    ],
+    "discarded": "- Claimants who have already paid for another source of money are then banned from applying again."
+  },
+  {
+    "index": 10,
+    "engine": "ai",
+    "seconds": 0.292,
+    "gradeBefore": 13.436666666666667,
+    "gradeAfter": 11.762727272727272,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Vehicles entering the campus between 10 pm and 6 am must be recorded at the security desk with the driver's licence number."
+    ]
+  },
+  {
+    "index": 11,
+    "engine": "ai",
+    "seconds": 0.359,
+    "gradeBefore": 11.22636363636364,
+    "gradeAfter": 5.362142857142857,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Half of the security money of Rs. 6,000 is adjusted against dues.",
+      "The rest is refunded within 3 months of leaving."
+    ]
+  }
+]

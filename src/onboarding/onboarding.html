@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClarityGaze setup</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Set up ClarityGaze</h1>
+      <p>ClarityGaze watches for places you read again and again, and offers them in simple words.</p>
+
+      <section class="card">
+        <h2>1. Allow the camera</h2>
+        <p>Video is processed on this computer only. It is never saved or sent anywhere.</p>
+        <button class="primary" id="allow" type="button">Allow camera</button>
+        <p id="camera-status" class="muted" role="status"></p>
+        <video id="preview" muted playsinline hidden aria-label="Camera preview"></video>
+      </section>
+
+      <section class="card">
+        <h2>2. Teach it your eyes (about 30 seconds)</h2>
+        <p>Look at each dot and click it. Keep your head still. There are 9 dots, twice each.</p>
+        <button id="calibrate" type="button" disabled>Start calibration</button>
+        <button id="clear" type="button">Forget my calibration</button>
+        <p id="calibration-status" class="muted" role="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>3. Check how accurate it is</h2>
+        <p>Look at each of 5 dots until it moves. No clicking. Do this now and then to see it improve.</p>
+        <button id="check" type="button" disabled>Check accuracy</button>
+        <p id="check-status" class="muted" role="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>4. Read</h2>
+        <p>Turn reading help on from the ClarityGaze button in the toolbar. It keeps learning: every click teaches it where your eyes were, and if you close help you did not want, it offers less often.</p>
+      </section>
+    </main>
+
+    <div id="stage" hidden>
+      <p id="hint" role="status">Look at the dot, then click it. Press Esc to stop.</p>
+      <button id="target" type="button" aria-label="Calibration dot"></button>
+    </div>
+    <script type="module" src="onboarding.js"></script>
+  </body>
+</html>

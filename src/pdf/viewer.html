@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClarityGaze PDF reader</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body>
+    <div class="toolbar">
+      <strong>ClarityGaze PDF reader</strong>
+      <label>Open a PDF <input type="file" id="file" accept="application/pdf" /></label>
+      <span id="pdf-status" class="muted" role="status">Choose a PDF from this computer, or drop it here.</span>
+    </div>
+    <div id="pages"></div>
+    <script type="module" src="viewer.js"></script>
+  </body>
+</html>

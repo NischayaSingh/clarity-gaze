@@ -1,0 +1,172 @@
+[
+  {
+    "index": 0,
+    "engine": "ai",
+    "seconds": 1.297,
+    "gradeBefore": 10.663333333333338,
+    "gradeAfter": 2.187692307692309,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Tenants must pay the monthly rent of Rs. 8,500 by the 5th day of each month.",
+      "If not, a late fee of Rs. 200 is charged."
+    ]
+  },
+  {
+    "index": 1,
+    "engine": "rules",
+    "seconds": 0.349,
+    "gradeBefore": 12.867741935483874,
+    "gradeAfter": 7.566666666666666,
+    "note": "AI rewrite discarded (a \"not\" or \"unless\" was lost).",
+    "bullets": [
+      "Passengers are required to report at the boarding gate not less than 25 minutes before departure.",
+      "Also, no passenger will be permitted to board after the gate has been closed."
+    ],
+    "discarded": "- Passengers must be at the boarding gate at least 25 minutes before the start of the trip.\n- No passenger may board after the gate is closed."
+  },
+  {
+    "index": 2,
+    "engine": "ai",
+    "seconds": 0.317,
+    "gradeBefore": 12.187142857142856,
+    "gradeAfter": 10.310434782608699,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "If a policyholder does not pay the premium within the 30-day grace period, the policy will end and no claim will be accepted."
+    ]
+  },
+  {
+    "index": 3,
+    "engine": "ai",
+    "seconds": 0.323,
+    "gradeBefore": 12.608571428571427,
+    "gradeAfter": 5.315000000000001,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "The warranty is valid for 24 months from the day it is bought.",
+      "It is not valid if someone has opened an unapproved person."
+    ]
+  },
+  {
+    "index": 4,
+    "engine": "ai",
+    "seconds": 0.361,
+    "gradeBefore": 12.402758620689657,
+    "gradeAfter": 6.727142857142859,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Patients must not eat or drink for at least 8 hours before the scheduled procedure.",
+      "However, plain water can be taken up to 2 hours before the procedure."
+    ]
+  },
+  {
+    "index": 5,
+    "engine": "rules",
+    "seconds": 0.298,
+    "gradeBefore": 12.421481481481482,
+    "gradeAfter": 7.156481481481482,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "An application for refund must be lodged within 15 days of cancellation.",
+      "In that case, 90 percent of the amount paid will be returned to the applicant."
+    ],
+    "discarded": "- Applicants can file a refund within 15 days of cancellation.\n- Then they get back 90 percent of the money."
+  },
+  {
+    "index": 6,
+    "engine": "ai",
+    "seconds": 0.258,
+    "gradeBefore": 12.29909090909091,
+    "gradeAfter": 7.58666666666667,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Residents can never use electric heaters in their rooms.",
+      "This applies even if the hostel rules say otherwise."
+    ]
+  },
+  {
+    "index": 7,
+    "engine": "rules",
+    "seconds": 0.445,
+    "gradeBefore": 9.98076923076923,
+    "gradeAfter": 9.52692307692308,
+    "note": "AI rewrite discarded (longer than the original).",
+    "bullets": [
+      "Library members who retain a book beyond 14 days can be made to pay a fine of Rs. 5 per day until the book is returned."
+    ],
+    "discarded": "- Members who keep a book for more than 14 days must pay Rs. 5 for each day.\n- The fine continues until the book is returned.\n- The fine is then cut off at that point."
+  },
+  {
+    "index": 8,
+    "engine": "ai",
+    "seconds": 0.305,
+    "gradeBefore": 12.875652173913043,
+    "gradeAfter": 7.609761904761903,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "The employee must give proof of investment by 10 January.",
+      "If not, tax is deducted at source without considering any exemption."
+    ]
+  },
+  {
+    "index": 9,
+    "engine": "ai",
+    "seconds": 0.314,
+    "gradeBefore": 14.065384615384616,
+    "gradeAfter": 5.805,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "Cardholders should block the card as soon as they notice it is lost.",
+      "The bank is not responsible for transactions before the loss is reported."
+    ]
+  },
+  {
+    "index": 10,
+    "engine": "rules",
+    "seconds": 0.384,
+    "gradeBefore": 15.022941176470592,
+    "gradeAfter": 8.350000000000005,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Water supply to the premises may be discontinued where the dues remain unpaid for more than 2 months.",
+      "Also, it will be restored only after payment of Rs. 750 as restoration charges."
+    ],
+    "discarded": "- Water supply is cut off if the dues are not paid for more than 2 months.\n- It comes back only after Rs. 750 is paid as restoration charges."
+  },
+  {
+    "index": 11,
+    "engine": "rules",
+    "seconds": 0.334,
+    "gradeBefore": 10.978333333333332,
+    "gradeAfter": 10.978333333333332,
+    "note": "AI rewrite discarded (a \"not\" or \"unless\" was lost).",
+    "bullets": [
+      "No refund of the registration fee of Rs. 1,000 will be made under any circumstances, except where the course is cancelled by the institute."
+    ],
+    "discarded": "- The registration fee of Rs. 1,000 will never be refunded.\n- The one exception is when the institute cancels the course."
+  },
+  {
+    "index": 12,
+    "engine": "ai",
+    "seconds": 0.349,
+    "gradeBefore": 12.250000000000004,
+    "gradeAfter": 5.806666666666668,
+    "note": "Written by AI on your device. Check the original before you act.",
+    "bullets": [
+      "The successful bidder must deposit 10 percent of the bid amount within 7 days.",
+      "The rest must be paid within 45 days after that."
+    ]
+  },
+  {
+    "index": 13,
+    "engine": "rules",
+    "seconds": 0.271,
+    "gradeBefore": 13.901739130434787,
+    "gradeAfter": 13.901739130434787,
+    "note": "AI rewrite discarded (too much new wording).",
+    "bullets": [
+      "Persons above 60 years of age are exempted from appearing in person, provided they submit a medical certificate issued by a government doctor."
+    ],
+    "discarded": "- Persons over 60 years old need not come in person if they send a medical certificate given by a government doctor."
+  }
+]

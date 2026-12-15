@@ -1,0 +1,4 @@
+{
+  "model": "claritygaze-360m",
+  "system": "Rewrite the text in plain English as short bullet points. Start each point with \"- \". Keep every number, date, amount and condition. Do not add anything."
+}
